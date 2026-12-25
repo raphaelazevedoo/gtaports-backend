@@ -1,0 +1,1643 @@
+[
+  {
+    "id": 0,
+    "title": "CarlNX",
+    "url": "https://github.com/Holymagi/CarlNX",
+    "kind": "Port",
+    "platform": [
+      "Switch"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v0.8.0",
+      "date": "2026-12-22",
+      "files": [
+        "CarlNX_v0.8.0_BETA.zip",
+        "gta_sa.elf.symbols.txt",
+        "gta_sa.nro"
+      ],
+      "preview": true,
+      "release": "https://github.com/Holymagi/CarlNX/releases/tag/v0.8.0"
+    }
+  },
+  {
+    "id": 1,
+    "title": "gtav-nx",
+    "url": "https://github.com/LoLrD/gtav-nx",
+    "kind": "Port",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.0",
+      "date": "2026-12-23",
+      "files": [],
+      "preview": false,
+      "release": "https://github.com/LoLrD/gtav-nx/releases/tag/v0.3.0"
+    }
+  },
+  {
+    "id": 2,
+    "title": "gtavcs_nx",
+    "url": "https://github.com/marmota94/gtavcs_nx",
+    "kind": "Port",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false,
+    "review": true
+  },
+  {
+    "id": 3,
+    "title": "GTA4NX",
+    "url": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
+    "kind": "Port",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v163-master-edition",
+      "date": "2026-12-16",
+      "files": [
+        "GTA4NX.v163.Master.Edition.zip",
+        "SHA256SUMS.txt"
+      ],
+      "preview": false,
+      "release": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch/releases/tag/v163-master-edition"
+    }
+  },
+  {
+    "id": 4,
+    "title": "gta3-nx",
+    "url": "https://github.com/mariob0y/gta3-nx",
+    "kind": "Port",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.0.4",
+      "date": "2026-10-16",
+      "files": [
+        "gta3.nro"
+      ],
+      "preview": false,
+      "release": "https://github.com/mariob0y/gta3-nx/releases/tag/1.0.4"
+    }
+  },
+  {
+    "id": 5,
+    "title": "GTA SA Vita",
+    "url": "https://github.com/TheOfficialFloW/gtasa_vita",
+    "kind": "Port",
+    "platform": [
+      "PS Vita"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v2.1",
+      "date": "2021-08-28",
+      "files": [
+        "gamefiles.zip",
+        "GTASA.vpk"
+      ],
+      "preview": false,
+      "release": "https://github.com/TheOfficialFloW/gtasa_vita/releases/tag/v2.1"
+    }
+  },
+  {
+    "id": 6,
+    "title": "GTA CTW Vita",
+    "url": "https://github.com/TheOfficialFloW/gtactw_vita",
+    "kind": "Port",
+    "platform": [
+      "PS Vita"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.2",
+      "date": "2021-06-04",
+      "files": [
+        "GTACTW.vpk"
+      ],
+      "preview": false,
+      "release": "https://github.com/TheOfficialFloW/gtactw_vita/releases/tag/v1.2"
+    }
+  },
+  {
+    "id": 7,
+    "title": "reLCS Vita",
+    "url": "https://github.com/fauxrougee/GTALCS-psvita-port",
+    "kind": "Port",
+    "platform": [
+      "PS Vita"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v01.19",
+      "date": "2026-10-02",
+      "files": [
+        "reLCS-01.19-intro-complete.vpk",
+        "SHA256SUMS.txt",
+        "update.txt"
+      ],
+      "preview": false,
+      "release": "https://github.com/fauxrougee/GTALCS-psvita-port/releases/tag/v01.19"
+    }
+  },
+  {
+    "id": 8,
+    "title": "reSA Android Evolved",
+    "url": "https://github.com/codepdbh/resa-android-evolved",
+    "kind": "Port",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.4.9",
+      "date": "2026-12-21",
+      "files": [
+        "reSA-Android-Evolved-v0.4.9-arm64.apk",
+        "reSA-Android-Evolved-v0.4.9-armv7-EXPERIMENTAL.apk"
+      ],
+      "preview": false,
+      "release": "https://github.com/codepdbh/resa-android-evolved/releases/tag/v0.4.9"
+    }
+  },
+  {
+    "id": 9,
+    "title": "PSPRecomp VCS",
+    "url": "https://github.com/codepdbh/PSPRecomp-VCS-Android",
+    "kind": "Port",
+    "platform": [
+      "Android"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v0.5.0-beta",
+      "date": "2026-12-02",
+      "files": [
+        "VCS-Android-0.5.0-beta-arm64.apk",
+        "VCS-Android-0.5.0-beta-armv7-32bit.apk"
+      ],
+      "preview": true,
+      "release": "https://github.com/codepdbh/PSPRecomp-VCS-Android/releases/tag/v0.5.0-beta"
+    }
+  },
+  {
+    "id": 10,
+    "title": "VCS Recomp",
+    "url": "https://github.com/gothamor/gta-vcs-recomp",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.0",
+      "date": "2026-11-14",
+      "files": [
+        "VCS-Recomp-0.3.0-macos-arm64.dmg",
+        "VCS-Recomp-0.3.0-macos-arm64.dmg.sha256",
+        "VCS-Recomp-0.3.0-windows.zip",
+        "VCS-Recomp-0.3.0-windows.zip.sha256",
+        "VCS-Recomp-0.3.0-x86_64.AppImage",
+        "VCS-Recomp-0.3.0-x86_64.AppImage.sha256"
+      ],
+      "preview": false,
+      "release": "https://github.com/gothamor/gta-vcs-recomp/releases/tag/v0.3.0"
+    }
+  },
+  {
+    "id": 11,
+    "title": "CTW PSP Recomp",
+    "url": "https://github.com/highcmd/chinatown-wars-psp-recomp",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.1.5",
+      "date": "2026-10-23",
+      "files": [
+        "CTWLauncher.exe"
+      ],
+      "preview": false,
+      "release": "https://github.com/highcmd/chinatown-wars-psp-recomp/releases/tag/v0.1.5"
+    }
+  },
+  {
+    "id": 12,
+    "title": "CTW Native",
+    "url": "https://github.com/official-kryo-to/ctw-native",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.8.0",
+      "date": "2026-12-23",
+      "files": [
+        "CTW-Native-Linux-x86_64.tar.gz",
+        "CTW-Native-Porter.exe",
+        "SHA256SUMS.txt"
+      ],
+      "preview": false,
+      "release": "https://github.com/official-kryo-to/ctw-native/releases/tag/v0.8.0"
+    }
+  },
+  {
+    "id": 13,
+    "title": "LCS PS2 Recomp",
+    "url": "https://github.com/NicoWayne95/lcs-ps2-recomp",
+    "kind": "Port",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.2",
+      "date": "2026-12-23",
+      "files": [
+        "LCS-Recomp-Beta-0.3.2-portable.zip",
+        "lcs-recomp-kit-0.3.2.zip",
+        "manifest.json",
+        "manifest.json.sig",
+        "PATCHNOTES.md"
+      ],
+      "preview": false,
+      "release": "https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.2"
+    }
+  },
+  {
+    "id": 14,
+    "title": "GTA LCS PC",
+    "url": "https://github.com/illustricious/gta-lcs-pc",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.4.0",
+      "date": "2026-12-23",
+      "files": [
+        "GTA-LCS-0.4.0-Linux-x86_64.deb",
+        "GTA-LCS-0.4.0-macOS-Intel.dmg",
+        "GTA-LCS-0.4.0-Windows-x64.exe",
+        "lcs-linux-install.sh"
+      ],
+      "preview": false,
+      "release": "https://github.com/illustricious/gta-lcs-pc/releases/tag/v0.4.0"
+    }
+  },
+  {
+    "id": 15,
+    "title": "LCS Recomp PS2",
+    "url": "https://github.com/emptystill/gta-lcs-recomp",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.1.7",
+      "date": "2026-12-14",
+      "files": [
+        "LCS-Recomp-0.1.7-macos-arm64.dmg",
+        "LCS-Recomp-0.1.7-macos-arm64.dmg.sha256",
+        "LCS-Recomp-0.1.7-windows.zip",
+        "LCS-Recomp-0.1.7-windows.zip.sha256",
+        "LCS-Recomp-0.1.7-x86_64.AppImage",
+        "LCS-Recomp-0.1.7-x86_64.AppImage.sha256"
+      ],
+      "preview": false,
+      "release": "https://github.com/emptystill/gta-lcs-recomp/releases/tag/v0.1.7"
+    }
+  },
+  {
+    "id": 16,
+    "title": "sa_modern",
+    "url": "https://github.com/Almamu/sa_modern",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.2",
+      "date": "2026-12-22",
+      "files": [
+        "gtasa-pc-v0.3.2-linux-aarch64-debug.tar.xz",
+        "gtasa-pc-v0.3.2-linux-aarch64.tar.xz",
+        "gtasa-pc-v0.3.2-linux-i386-debug.tar.xz",
+        "gtasa-pc-v0.3.2-linux-i386.tar.xz",
+        "gtasa-pc-v0.3.2-linux-x86-64-debug.tar.xz",
+        "gtasa-pc-v0.3.2-linux-x86-64.tar.xz",
+        "gtasa-pc-v0.3.2-macos-arm64-debug.zip",
+        "gtasa-pc-v0.3.2-macos-arm64.zip",
+        "gtasa-pc-v0.3.2-windows-x64.zip",
+        "gtasa-pc-v0.3.2-windows-x86.zip",
+        "SHA256SUMS"
+      ],
+      "preview": false,
+      "release": "https://github.com/Almamu/sa_modern/releases/tag/v0.3.2"
+    }
+  },
+  {
+    "id": 17,
+    "title": "gtav-recomp",
+    "url": "https://github.com/andrewnakas/gtav-recomp",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux",
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.5.0",
+      "date": "2026-11-28",
+      "files": [
+        "gtav-recomp-linux-x64.tar.gz",
+        "gtav-recomp-macos-arm64.zip",
+        "gtav-recomp-src-v0.5.0-android.tar.xz",
+        "gtav-recomp-src-v0.5.0-windows.tar.xz",
+        "gtav-recomp-src-v0.5.0.tar.xz",
+        "gtav-recomp-windows-x64.zip",
+        "GTAV.apk"
+      ],
+      "preview": false,
+      "release": "https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.5.0"
+    }
+  },
+  {
+    "id": 18,
+    "title": "reStories",
+    "url": "https://github.com/knackers4/res",
+    "kind": "Port",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "relcs",
+      "date": "2024-09-22",
+      "files": [
+        "reLCS-win-amd64-librw_d3d9-oal-Debug.exe",
+        "reLCS-win-amd64-librw_d3d9-oal-Release.exe",
+        "reLCS-win-amd64-librw_gl3_glfw-oal-Debug.exe",
+        "reLCS-win-amd64-librw_gl3_glfw-oal-Release.exe",
+        "reLCSAssetConverter.exe"
+      ],
+      "preview": false,
+      "release": "https://github.com/knackers4/res/releases/tag/relcs"
+    }
+  },
+  {
+    "id": 19,
+    "title": "OpenRW",
+    "url": "https://github.com/rwengine/openrw",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false
+  },
+  {
+    "id": 20,
+    "title": "Carnage3D",
+    "url": "https://github.com/codenamecpp/carnage3d",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "test_5",
+      "date": "2026-12-25",
+      "files": [
+        "bin_windows.zip"
+      ],
+      "preview": true,
+      "release": "https://github.com/codenamecpp/carnage3d/releases/tag/test_5"
+    }
+  },
+  {
+    "id": 21,
+    "title": "LibertyRecomp",
+    "url": "https://github.com/OZORDI/LibertyRecomp",
+    "kind": "Port",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "review": true,
+    "seed": {
+      "tag": "v1.0.1",
+      "date": "2025-12-13",
+      "files": [],
+      "preview": false,
+      "release": "https://github.com/OZORDI/LibertyRecomp/releases/tag/v1.0.1"
+    }
+  },
+  {
+    "id": 22,
+    "title": "SanLibre",
+    "url": "https://github.com/Smkh4x/SanLibre",
+    "kind": "Port",
+    "platform": [
+      "Linux"
+    ],
+    "preview": false,
+    "review": true
+  },
+  {
+    "id": 23,
+    "title": "LSPDNX",
+    "url": "https://github.com/StarkillerVv/LSPDNX-on-SHVNX",
+    "kind": "Mod",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.9.6",
+      "date": "2026-12-03",
+      "files": [
+        "LSPDNX-v0.9.6-full.zip",
+        "lspdnx.nro",
+        "sireneditor.nro"
+      ],
+      "preview": false,
+      "release": "https://github.com/StarkillerVv/LSPDNX-on-SHVNX/releases/tag/v0.9.6"
+    }
+  },
+  {
+    "id": 24,
+    "title": "SkyGfxMobile",
+    "url": "https://github.com/Jwkddj/GTASA_SkyGfxMobile",
+    "kind": "Mod",
+    "platform": [
+      "PS Vita"
+    ],
+    "preview": false,
+    "review": true
+  },
+  {
+    "id": 25,
+    "title": "GTA2 Modern Controls",
+    "url": "https://github.com/MagiCrazy/gta2-modern-controls",
+    "kind": "Mod",
+    "platform": [
+      "Steam Deck",
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.0.0",
+      "date": "2026-10-23",
+      "files": [
+        "GTA2ModernControls.asi",
+        "SHA256SUMS"
+      ],
+      "preview": false,
+      "release": "https://github.com/MagiCrazy/gta2-modern-controls/releases/tag/v1.0.0"
+    }
+  },
+  {
+    "id": 26,
+    "title": "Trilogy Chaos Mod",
+    "url": "https://github.com/gta-chaos-mod/Trilogy-ASI-Script",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.4.0",
+      "date": "2026-10-26",
+      "files": [
+        "Trilogy.Chaos.Mod.SA.v3.4.0.7z"
+      ],
+      "preview": false,
+      "release": "https://github.com/gta-chaos-mod/Trilogy-ASI-Script/releases/tag/v3.4.0"
+    }
+  },
+  {
+    "id": 27,
+    "title": "SilentPatch",
+    "url": "https://github.com/CookiePLMonster/SilentPatch",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.1-BUILD34.1-SA",
+      "date": "2026-08-15",
+      "files": [
+        "PurpleNinesFix.cs",
+        "SilentPatchDDraw.zip",
+        "SilentPatchIII.zip",
+        "SilentPatchSA.zip",
+        "SilentPatchVC.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/CookiePLMonster/SilentPatch/releases/tag/1.1-BUILD34.1-SA"
+    }
+  },
+  {
+    "id": 28,
+    "title": "FusionFix",
+    "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+    "kind": "Mod",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v5.1.2",
+      "date": "2026-10-15",
+      "files": [
+        "GTAIV.EFLC.FusionFix.zip",
+        "GTAIV.EFLC.FusionFixLegacyAddon.zip",
+        "GTAIV.EFLC.FusionFixOfflineInstaller.exe",
+        "GTAIV.EFLC.FusionFixWebInstaller.exe"
+      ],
+      "preview": false,
+      "release": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/releases/tag/v5.1.2"
+    }
+  },
+  {
+    "id": 29,
+    "title": "Project2DFX",
+    "url": "https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "review": true
+  },
+  {
+    "id": 30,
+    "title": "SkyGfx",
+    "url": "https://github.com/aap/skygfx",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v4.2b",
+      "date": "2021-05-08",
+      "files": [
+        "SkyGfx_SA_4.2b.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/aap/skygfx/releases/tag/v4.2b"
+    }
+  },
+  {
+    "id": 31,
+    "title": "SkyGfx III & VC",
+    "url": "https://github.com/aap/skygfx_vc",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.0b",
+      "date": "2020-08-11",
+      "files": [
+        "SkyGfx_III_VC_3.0b.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/aap/skygfx_vc/releases/tag/v3.0b"
+    }
+  },
+  {
+    "id": 32,
+    "title": "LibertyTweaks",
+    "url": "https://github.com/catsmackaroo/LibertyTweaks",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "1.8",
+      "date": "2025-10-06",
+      "files": [
+        "LibertyTweaks1.8.zip"
+      ],
+      "preview": true,
+      "release": "https://github.com/catsmackaroo/LibertyTweaks/releases/tag/1.8"
+    }
+  },
+  {
+    "id": 33,
+    "title": "ChaosIV",
+    "url": "https://github.com/bountifulellie/ChaosIV",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.4",
+      "date": "2020-08-05",
+      "files": [
+        "ChaosIV.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/bountifulellie/ChaosIV/releases/tag/v1.4"
+    }
+  },
+  {
+    "id": 34,
+    "title": "Liberty Visual",
+    "url": "https://github.com/TastyNut/LibertyVisual",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.0.0",
+      "date": "2024-11-30",
+      "files": [
+        "LV_CHRISTMAS.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/TastyNut/LibertyVisual/releases/tag/v1.0.0"
+    }
+  },
+  {
+    "id": 35,
+    "title": "IV Presence",
+    "url": "https://github.com/ClonkAndre/IV-Presence",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.5.1",
+      "date": "2025-06-07",
+      "files": [
+        "IV-Presence.Version.1.5.1.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ClonkAndre/IV-Presence/releases/tag/1.5.1"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Advanced Aiming",
+    "url": "https://github.com/DK22Pac/advanced-aiming-mod",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.3",
+      "date": "2017-04-09",
+      "files": [
+        "AdvancedAimingMod.1.3.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/DK22Pac/advanced-aiming-mod/releases/tag/1.3"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Collectibles on Radar",
+    "url": "https://github.com/kong78/collectibles-on-radar-gta-sa",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.0.4",
+      "date": "2025-04-27",
+      "files": [
+        "CollectiblesOnRadar.SA.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/kong78/collectibles-on-radar-gta-sa/releases/tag/v1.0.4"
+    }
+  },
+  {
+    "id": 38,
+    "title": "GPS",
+    "url": "https://github.com/AndroidModLoader/GTASA_GPS",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.2.1",
+      "date": "2022-12-31",
+      "files": [
+        "libGPS.so"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTASA_GPS/releases/tag/1.2.1"
+    }
+  },
+  {
+    "id": 39,
+    "title": "FixRadar",
+    "url": "https://github.com/AndroidModLoader/GTASA_FixRadar",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.0",
+      "date": "2022-01-17",
+      "files": [
+        "libFixRadar.so"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTASA_FixRadar/releases/tag/1.0"
+    }
+  },
+  {
+    "id": 40,
+    "title": "Online Radio",
+    "url": "https://github.com/AndroidModLoader/GTASA_OnlineRadio",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.0.2",
+      "date": "2021-09-11",
+      "files": [
+        "libOnlineRadio.so",
+        "net.rusjj.gtasa.onlineradio.ini"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTASA_OnlineRadio/releases/tag/1.0.2"
+    }
+  },
+  {
+    "id": 41,
+    "title": "More Settings",
+    "url": "https://github.com/AndroidModLoader/GTASA_MoreSettings",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.2",
+      "date": "2021-09-10",
+      "files": [
+        "libmoresettings.so"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTASA_MoreSettings/releases/tag/1.2"
+    }
+  },
+  {
+    "id": 42,
+    "title": "Draw Distance",
+    "url": "https://github.com/AndroidModLoader/GTASA_DrawDistance",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "1.1",
+      "date": "2021-09-10",
+      "files": [
+        "libdrawdistance.so"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTASA_DrawDistance/releases/tag/1.1"
+    }
+  },
+  {
+    "id": 43,
+    "title": "Haptics",
+    "url": "https://github.com/AndroidModLoader/GTA_Haptics",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 44,
+    "title": "Starry Skies",
+    "url": "https://github.com/AndroidModLoader/GTA_StarrySkies",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 45,
+    "title": "JPatch",
+    "url": "https://github.com/AndroidModLoader/JPatch",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 46,
+    "title": "LCS Snow Mobile",
+    "url": "https://github.com/AndroidModLoader/LCSSnowMobile",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 47,
+    "title": "ViceSkies",
+    "url": "https://github.com/AndroidModLoader/ViceSkies",
+    "kind": "Mod",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 48,
+    "title": "SA Rainbomizer",
+    "url": "https://github.com/Parik27/SA.Rainbomizer",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.2",
+      "date": "2021-08-22",
+      "files": [
+        "SA.Rainbomizer.v3.2.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/Parik27/SA.Rainbomizer/releases/tag/v3.2"
+    }
+  },
+  {
+    "id": 49,
+    "title": "IV Rainbomizer",
+    "url": "https://github.com/Parik27/IV.EFLC.Rainbomizer",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.0.3",
+      "date": "2021-03-18",
+      "files": [
+        "IV.Rainbomizer.v1.0.3.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/Parik27/IV.EFLC.Rainbomizer/releases/tag/v1.0.3"
+    }
+  },
+  {
+    "id": 50,
+    "title": "V Rainbomizer",
+    "url": "https://github.com/Parik27/V.Rainbomizer",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.3.10",
+      "date": "2026-03-26",
+      "files": [
+        "V.Rainbomizer.v3.3.10.7z"
+      ],
+      "preview": false,
+      "release": "https://github.com/Parik27/V.Rainbomizer/releases/tag/v3.3.10"
+    }
+  },
+  {
+    "id": 51,
+    "title": "GTAV Speedo",
+    "url": "https://github.com/ikt32/GTAVSpeedo",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.0.7",
+      "date": "2020-09-01",
+      "files": [
+        "iktSpeedo-v0.0.7-rel.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ikt32/GTAVSpeedo/releases/tag/v0.0.7"
+    }
+  },
+  {
+    "id": 52,
+    "title": "Vehicle Control",
+    "url": "https://github.com/ikt32/GTAVVehicleControl",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.1.2",
+      "date": "2019-05-09",
+      "files": [
+        "VehicleControl_v1.1.2-release.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ikt32/GTAVVehicleControl/releases/tag/v1.1.2"
+    }
+  },
+  {
+    "id": 53,
+    "title": "Chaos Mod V",
+    "url": "https://github.com/gta-chaos-mod/ChaosModV",
+    "kind": "Mod",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "2.2.1",
+      "date": "2026-05-07",
+      "files": [
+        "chaosmod.zip",
+        "installer.zip",
+        "symbols.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/gta-chaos-mod/ChaosModV/releases/tag/2.2.1"
+    }
+  },
+  {
+    "id": 54,
+    "title": "GTA V Save Converter",
+    "url": "https://github.com/quatr3ll/gtav-recomp-save-converter",
+    "kind": "Tool",
+    "platform": [
+      "Switch",
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 55,
+    "title": "Modloader Android",
+    "url": "https://github.com/RAZORRZR0/modloader-android",
+    "kind": "Tool",
+    "platform": [
+      "Android"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v0.4.1-dev.1",
+      "date": "2026-12-14",
+      "files": [
+        "gtasa-modloader-zygisk.zip",
+        "modloader-android-v0.4.1-dev.1-arm64.zip"
+      ],
+      "preview": true,
+      "release": "https://github.com/RAZORRZR0/modloader-android/releases/tag/v0.4.1-dev.1"
+    }
+  },
+  {
+    "id": 56,
+    "title": "openRAGE",
+    "url": "https://github.com/Two-Play/openRAGE",
+    "kind": "Tool",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.9.0",
+      "date": "2026-12-16",
+      "files": [
+        "openrage-v0.9.0-all-platforms.zip",
+        "openrage-v0.9.0-linux-x86_64.tar.gz",
+        "openrage-v0.9.0-macos-arm64.tar.gz",
+        "openrage-v0.9.0-windows-x86_64.zip",
+        "openrage-v0.9.0-x86_64.AppImage",
+        "openrage-v0.9.0-x86_64.flatpak",
+        "SHA256SUMS.txt"
+      ],
+      "preview": false,
+      "release": "https://github.com/Two-Play/openRAGE/releases/tag/v0.9.0"
+    }
+  },
+  {
+    "id": 57,
+    "title": "Ultimate ASI Loader",
+    "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v10.1.4",
+      "date": "2026-12-19",
+      "files": [
+        "Ultimate-ASI-Loader-NoPDB.zip",
+        "Ultimate-ASI-Loader-NoPDB_x64.zip",
+        "Ultimate-ASI-Loader.zip",
+        "Ultimate-ASI-Loader_x64.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/tag/v10.1.4"
+    }
+  },
+  {
+    "id": 58,
+    "title": "SparkIV",
+    "url": "https://github.com/ahmed605/SparkIV",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "review": true,
+    "seed": {
+      "tag": "v0.8.84",
+      "date": "2023-05-04",
+      "files": [
+        "Beta.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ahmed605/SparkIV/releases/tag/v0.8.84"
+    }
+  },
+  {
+    "id": 59,
+    "title": "CrashInfo",
+    "url": "https://github.com/JuniorDjjr/CrashInfo",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 60,
+    "title": "Savegame Editor",
+    "url": "https://github.com/gtasa-savegame-editor/gtasa-savegame-editor",
+    "kind": "Tool",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v3.3-rc.31",
+      "date": "2026-08-07",
+      "files": [
+        "GTA-SA-Savegame-Editor.deb.zip",
+        "GTA-SA-Savegame-Editor.jar.zip",
+        "GTA-SA-Savegame-Editor.macOS.zip",
+        "GTA-SA-Savegame-Editor.rpm.zip",
+        "GTA-SA-Savegame-Editor.Windows.zip"
+      ],
+      "preview": true,
+      "release": "https://github.com/gtasa-savegame-editor/gtasa-savegame-editor/releases/tag/v3.3-rc.31"
+    }
+  },
+  {
+    "id": 61,
+    "title": "plugin-sdk",
+    "url": "https://github.com/DK22Pac/plugin-sdk",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 62,
+    "title": "Sanny Builder",
+    "url": "https://github.com/sannybuilder/dev",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v4.2.0",
+      "date": "2025-08-04",
+      "files": [
+        "SannyBuilder-v4.2.0.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/sannybuilder/dev/releases/tag/v4.2.0"
+    }
+  },
+  {
+    "id": 63,
+    "title": "Sanny Builder Library",
+    "url": "https://github.com/sannybuilder/library",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 64,
+    "title": "CLEO 5",
+    "url": "https://github.com/cleolibrary/CLEO5",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "preview",
+      "date": "2026-12-25",
+      "files": [
+        "SA.CLEO-v5.6.0-c1551ec.zip"
+      ],
+      "preview": true,
+      "release": "https://github.com/cleolibrary/CLEO5/releases/tag/preview"
+    }
+  },
+  {
+    "id": 65,
+    "title": "CodeWalker",
+    "url": "https://github.com/dexyfex/CodeWalker",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 66,
+    "title": "ScriptHookVDotNet",
+    "url": "https://github.com/scripthookvdotnet/scripthookvdotnet",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.6.0",
+      "date": "2022-12-29",
+      "files": [
+        "ScriptHookVDotNet.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/scripthookvdotnet/scripthookvdotnet/releases/tag/v3.6.0"
+    }
+  },
+  {
+    "id": 67,
+    "title": "Sollumz",
+    "url": "https://github.com/Sollumz/Sollumz",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v2.9.1",
+      "date": "2026-11-10",
+      "files": [
+        "Sollumz.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/Sollumz/Sollumz/releases/tag/v2.9.1"
+    }
+  },
+  {
+    "id": 68,
+    "title": "DragonFF",
+    "url": "https://github.com/Parik27/DragonFF",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v1.0.0",
+      "date": "2025-06-07",
+      "files": [],
+      "preview": false,
+      "release": "https://github.com/Parik27/DragonFF/releases/tag/v1.0.0"
+    }
+  },
+  {
+    "id": 69,
+    "title": "GTA V Data Dumps",
+    "url": "https://github.com/DurtyFree/gta-v-data-dumps",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 70,
+    "title": "GTA IV Setup Utility",
+    "url": "https://github.com/gillian-guide/GTAIVSetupUtility",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.1.3",
+      "date": "2026-12-25",
+      "files": [
+        "GTAIVSetupUtility.exe"
+      ],
+      "preview": false,
+      "release": "https://github.com/gillian-guide/GTAIVSetupUtility/releases/tag/v3.1.3"
+    }
+  },
+  {
+    "id": 71,
+    "title": "AndroidModLoader",
+    "url": "https://github.com/AndroidModLoader/AndroidModLoader",
+    "kind": "Tool",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 72,
+    "title": "GTA CrashInfo",
+    "url": "https://github.com/AndroidModLoader/GTA_CrashInfo",
+    "kind": "Tool",
+    "platform": [
+      "Android"
+    ],
+    "preview": false
+  },
+  {
+    "id": 73,
+    "title": "CLEO for AML",
+    "url": "https://github.com/AndroidModLoader/GTA_CLEOMod",
+    "kind": "Tool",
+    "platform": [
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "2.0.1.2",
+      "date": "2022-01-17",
+      "files": [
+        "libCLEOMod.so"
+      ],
+      "preview": false,
+      "release": "https://github.com/AndroidModLoader/GTA_CLEOMod/releases/tag/2.0.1.2"
+    }
+  },
+  {
+    "id": 74,
+    "title": "Mod Loader",
+    "url": "https://github.com/thelink2012/modloader",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.10",
+      "date": "2026-08-08",
+      "files": [
+        "modloader.zip",
+        "pdb-symbols.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/thelink2012/modloader/releases/tag/v0.3.10"
+    }
+  },
+  {
+    "id": 75,
+    "title": "Handling Editor",
+    "url": "https://github.com/ikt32/GTAVHandlingEditor",
+    "kind": "Tool",
+    "platform": [
+      "PC"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v3.0.0",
+      "date": "2023-01-06",
+      "files": [
+        "RTHandlingEditor-v3.0.0.zip"
+      ],
+      "preview": false,
+      "release": "https://github.com/ikt32/GTAVHandlingEditor/releases/tag/v3.0.0"
+    }
+  },
+  {
+    "id": 76,
+    "title": "GTA Stories Recompiled",
+    "url": "https://github.com/batinium/gta-stories-recompiled",
+    "kind": "Port",
+    "platform": [
+      "PC",
+      "Android"
+    ],
+    "preview": false,
+    "seed": {
+      "tag": "v0.3.4",
+      "date": "2026-12-20",
+      "files": [
+        "GTA-Stories-Recompiled-0.3.4-android.apk",
+        "GTA-Stories-Recompiled-0.3.4-android.apk.sha256",
+        "GTA-Stories-Recompiled-0.3.4-recomplauncher.zip",
+        "GTA-Stories-Recompiled-0.3.4-recomplauncher.zip.sha256",
+        "GTA-Stories-Recompiled-0.3.4-source.zip",
+        "GTA-Stories-Recompiled-0.3.4-source.zip.sha256",
+        "recompa.json"
+      ],
+      "preview": false,
+      "release": "https://github.com/batinium/gta-stories-recompiled/releases/tag/v0.3.4"
+    }
+  },
+  {
+    "id": 77,
+    "title": "GTA SA PS2 Recompiled",
+    "url": "https://github.com/batinium/gta-sa-ps2-recompiled",
+    "kind": "Port",
+    "platform": [
+      "Linux",
+      "Steam Deck"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v0.1.3-preview1",
+      "date": "2026-12-19",
+      "files": [
+        "GTA-SA-PS2-Recompiled-0.1.3-preview1-Linux-x64.AppImage",
+        "GTA-SA-PS2-Recompiled-0.1.3-preview1-Linux-x64.AppImage.sha256"
+      ],
+      "preview": true,
+      "release": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/tag/v0.1.3-preview1"
+    }
+  },
+  {
+    "id": 78,
+    "title": "LetsGoBowling",
+    "url": "https://github.com/GalvarinoDev/LetsGoBowling",
+    "kind": "Tool",
+    "platform": [
+      "Linux",
+      "Steam Deck"
+    ],
+    "preview": true,
+    "seed": {
+      "tag": "v1",
+      "date": "2026-05-14",
+      "files": [
+        "GamingTweaksAppliedIV.desktop"
+      ],
+      "preview": true,
+      "release": "https://github.com/GalvarinoDev/LetsGoBowling/releases/tag/v1"
+    }
+  },
+  {
+    "id": 79,
+    "title": "Build GTA V for Switch with TU27",
+    "url": "https://github.com/LoLrD/gtav-nx/blob/main/docs/building-gtav.md",
+    "kind": "Guide",
+    "platform": [
+      "Switch"
+    ],
+    "preview": false
+  },
+  {
+    "id": 80,
+    "title": "Run GTA IV scripts with Proton",
+    "url": "https://github.com/terence1990/gta4-steam-deck",
+    "kind": "Guide",
+    "platform": [
+      "Steam Deck"
+    ],
+    "preview": false
+  },
+  {
+    "id": 81,
+    "title": "Set up Rockstar Games Launcher on Deck",
+    "url": "https://deckpointer.com/guides/gta-5-rockstar-games-launcher-steam-deck/",
+    "kind": "Guide",
+    "platform": [
+      "Steam Deck"
+    ],
+    "preview": false
+  },
+  {
+    "id": 82,
+    "title": "Check Linux support for sa_modern",
+    "url": "https://github.com/Almamu/sa_modern/blob/main/docs/linux-port.md",
+    "kind": "Guide",
+    "platform": [
+      "Linux"
+    ],
+    "preview": false
+  },
+  {
+    "id": 83,
+    "title": "Start playing with sa_modern",
+    "url": "https://github.com/Almamu/sa_modern/blob/main/docs/quickstart.md",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 84,
+    "title": "Optimize GTA IV",
+    "url": "https://gillian-guide.github.io/optimization/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 85,
+    "title": "Configure GTA IV after setup",
+    "url": "https://gillian-guide.github.io/additional-setup/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 86,
+    "title": "Check mod dependencies",
+    "url": "https://gillian-guide.github.io/resources/mod-dependencies/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 87,
+    "title": "Install FusionFix",
+    "url": "https://gillian-guide.github.io/essential-modding/fusionfix/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 88,
+    "title": "Use the Liberty mod pack",
+    "url": "https://gillian-guide.github.io/drag-and-drop-archive/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 89,
+    "title": "Write your first FiveM Lua script",
+    "url": "https://docs.fivem.net/docs/scripting-manual/introduction/creating-your-first-script/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 90,
+    "title": "Understand FiveM resources",
+    "url": "https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 91,
+    "title": "Create static meshes in Blender",
+    "url": "https://docs.sollumz.org/tutorials/creating-static-meshes",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 92,
+    "title": "Build static collisions",
+    "url": "https://docs.sollumz.org/tutorials/creating-static-collisions",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 93,
+    "title": "Convert a prop to a drawable",
+    "url": "https://docs.sollumz.org/tutorials/creating-props/converting-to-drawable",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 94,
+    "title": "Choose a Sanny Builder edit mode",
+    "url": "https://docs.sannybuilder.com/edit-modes",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 95,
+    "title": "Use scripting extensions",
+    "url": "https://docs.sannybuilder.com/edit-modes/extensions",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 96,
+    "title": "Explore the script editor",
+    "url": "https://docs.sannybuilder.com/editor/features",
+    "kind": "Guide",
+    "platform": [
+      "PC"
+    ],
+    "preview": false
+  },
+  {
+    "id": 97,
+    "title": "Understand OpenRW limitations",
+    "url": "https://github.com/rwengine/openrw/wiki/FAQ",
+    "kind": "Guide",
+    "platform": [
+      "PC",
+      "Linux"
+    ],
+    "preview": false
+  },
+  {
+    "id": 98,
+    "title": "Run the PS2 AppImage on Steam Deck",
+    "url": "https://github.com/batinium/gta-sa-ps2-recompiled/blob/main/docs/LINUX.md",
+    "kind": "Guide",
+    "platform": [
+      "Linux",
+      "Steam Deck"
+    ],
+    "preview": false
+  }
+]
