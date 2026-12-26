@@ -46,7 +46,7 @@
       "Switch"
     ],
     "preview": false,
-    "review": true
+    "policy": "research"
   },
   {
     "id": 3,
@@ -445,14 +445,14 @@
       "PC"
     ],
     "preview": false,
-    "review": true,
     "seed": {
       "tag": "v1.0.1",
       "date": "2025-12-13",
       "files": [],
       "preview": false,
       "release": "https://github.com/OZORDI/LibertyRecomp/releases/tag/v1.0.1"
-    }
+    },
+    "policy": "research"
   },
   {
     "id": 22,
@@ -463,7 +463,7 @@
       "Linux"
     ],
     "preview": false,
-    "review": true
+    "policy": "research"
   },
   {
     "id": 23,
@@ -495,7 +495,7 @@
       "PS Vita"
     ],
     "preview": false,
-    "review": true
+    "policy": "research"
   },
   {
     "id": 25,
@@ -592,7 +592,25 @@
       "PC"
     ],
     "preview": false,
-    "review": true
+    "policy": "variants",
+    "variants": {
+      "III": [
+        "gta3",
+        "III.Project2DFX.zip"
+      ],
+      "VC": [
+        "gtavc",
+        "VC.Project2DFX.zip"
+      ],
+      "SA": [
+        "gtasa",
+        "SA.Project2DFX.zip"
+      ],
+      "IV": [
+        "gtaiv",
+        "IV.Project2DFX.zip"
+      ]
+    }
   },
   {
     "id": 30,
@@ -1090,21 +1108,26 @@
   {
     "id": 58,
     "title": "SparkIV",
-    "url": "https://github.com/ahmed605/SparkIV",
+    "url": "https://github.com/reditec/SparkIV",
     "kind": "Tool",
     "platform": [
       "PC"
     ],
-    "preview": false,
-    "review": true,
+    "preview": true,
     "seed": {
-      "tag": "v0.8.84",
-      "date": "2023-05-04",
+      "tag": "v0.9.0-alpha.13",
       "files": [
-        "Beta.zip"
+        "assets.win.json",
+        "reditec.SparkIV-0.9.0-alpha.13-delta.nupkg",
+        "reditec.SparkIV-0.9.0-alpha.13-full.nupkg",
+        "reditec.SparkIV-win-Portable.zip",
+        "reditec.SparkIV-win-Setup.exe",
+        "RELEASES",
+        "releases.win.json"
       ],
-      "preview": false,
-      "release": "https://github.com/ahmed605/SparkIV/releases/tag/v0.8.84"
+      "release": "https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.13",
+      "preview": true,
+      "date": "2026-12-13"
     }
   },
   {

@@ -26,7 +26,7 @@ jobs:
           remote=$(git ls-remote --heads origin snapshots)
           if [ -n "$remote" ]; then
             git fetch origin refs/heads/snapshots:refs/remotes/origin/snapshots
-            git show origin/snapshots:catalog.json >previous.json
+            git show origin/snapshots:catalog-v2.json >previous.json || git show origin/snapshots:catalog.json >previous.json
           fi
       - run: node sync.mjs
         env:
@@ -42,7 +42,8 @@ jobs:
           parent=()
           if test -f previous.json; then parent=(-p origin/snapshots); fi
           blob=$(git hash-object -w public/catalog.json)
-          tree=$(printf '100644 blob %s\tcatalog.json\n' "$blob" | git mktree)
+          v2=$(git hash-object -w public/catalog-v2.json)
+          tree=$(printf '100644 blob %s\tcatalog.json\n100644 blob %s\tcatalog-v2.json\n' "$blob" "$v2" | git mktree)
           commit=$(git commit-tree "$tree" "${parent[@]}" -m "Catalog $GITHUB_RUN_ID")
           git push origin "$commit:refs/heads/snapshots"
   publish:

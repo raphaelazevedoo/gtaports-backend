@@ -1,16 +1,38 @@
 import fs from 'node:fs'
 import {pathToFileURL} from 'node:url'
 export const sources=JSON.parse(fs.readFileSync(new URL('sources.json',import.meta.url)))
+const legacy=JSON.parse(fs.readFileSync(new URL('legacy.json',import.meta.url)))
+export function projectLegacy(feed){
+ const entries=legacy.entries.map(base=>{
+  const e=feed.entries.find(x=>x.id===base.id)
+  if(!e||base.url!==e.url||e.variants||e.health==='research')return base
+  return e
+ })
+ return {schema:1,checked:feed.checked,failures:entries.filter(e=>e.health==='retry').length,entries}
+}
 const pattern=/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/
 const hosts=new Set(['github.com','deckpointer.com','gillian-guide.github.io','docs.fivem.net','docs.sollumz.org','docs.sannybuilder.com'])
 export function validate(s){
+ if(s.id!==undefined&&(!Number.isSafeInteger(s.id)||s.id<0))throw Error('invalid id')
  const u=new URL(s.url)
  if(u.protocol!=='https:'||u.username||u.password||u.port||!hosts.has(u.hostname)||s.kind!=='Guide'&&!pattern.test(s.url))throw Error('source')
 }
 export function select(s,old,rows){
  if(!Array.isArray(rows))throw Error('format')
  const keep=(health)=>({health,current:old})
- if(s.review)return keep('review')
+ if(s.policy==='research')return keep('research')
+ if(s.policy==='variants'){
+  const variants={}
+  for(const [game,[tag,name]] of Object.entries(s.variants)){
+   const match=rows.find(r=>r.tag_name===tag&&!r.draft&&!r.prerelease)
+   const asset=match?.assets?.find(a=>a.name===name)
+   if(!asset||asset.browser_download_url!==s.url+'/releases/download/'+tag+'/'+name)return keep('review')
+   const result=select({...s,policy:'single'},null,[{...match,assets:[asset]}])
+   if(result.health!=='files')return keep('review')
+   variants[game]=result.current
+  }
+  return {health:'files',current:null,variants}
+ }
  const list=rows.filter(r=>r.draft===false&&typeof r.prerelease==='boolean'&&(!r.prerelease||s.preview)&&Number.isFinite(Date.parse(r.published_at))).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at))
  if(!list.length)return keep(old||rows.length?'review':'source')
  const r=list[0],tag=r.tag_name
@@ -31,7 +53,7 @@ export function select(s,old,rows){
  return {health:files.length?'files':'notes',current:{tag,date,files,release:r.html_url,preview:r.prerelease,published:r.published_at}}
 }
 async function request(url,api){
- const headers={'User-Agent':'GTAPorts-catalog/0.2.0'}
+ const headers={'User-Agent':'GTAPorts-catalog/0.2.2'}
  if(api&&process.env.GITHUB_TOKEN)headers.Authorization='Bearer '+process.env.GITHUB_TOKEN
  for(let i=0;i<2;i++){
   try{
@@ -50,26 +72,31 @@ export async function sync(previous={},get=request){
  await Promise.all(Array.from({length:4},async()=>{
   while(queue.length){
    const s=queue.shift();validate(s)
-   const prev=previous.entries?.find(x=>x.url===s.url)
+   const prev=previous.entries?.find(x=>x.id===s.id&&x.url===s.url)
    const old=prev?.current||s.seed||null
    let result
    try{
     if(s.kind==='Guide'){await get(s.url,false);result={health:'guide',current:null}}
     else result=select(s,old,await get('https://api.github.com/repos/'+s.url.slice(19)+'/releases?per_page=20',true))
    }catch{result={health:'retry',current:old}}
+   if(prev?.variants&&s.policy==='variants'){
+    const older=Object.keys(prev.variants).some(k=>result.variants?.[k]?.published<prev.variants[k].published)
+    if(older||!result.variants)result={current:null,health:older?'review':result.health,variants:prev.variants}
+   }
    entries.push({id:s.id,url:s.url,...result})
   }
  }))
  const failures=entries.filter(e=>e.health==='retry').length
  if(failures>entries.length/4)throw Error('Too many failures. Keep previous deployment.')
- return {schema:1,checked:new Date().toISOString(),failures,entries:entries.sort((a,b)=>a.id-b.id)}
+ return {schema:2,checked:new Date().toISOString(),failures,entries:entries.sort((a,b)=>a.id-b.id)}
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const prev=fs.existsSync('previous.json')?JSON.parse(fs.readFileSync('previous.json')):{}
  const feed=await sync(prev)
  fs.mkdirSync('public',{recursive:true})
- fs.writeFileSync('public/catalog.json',JSON.stringify(feed))
- fs.writeFileSync('public/index.html','<!doctype html><html lang="en"><meta charset="utf-8"><title>GTAPorts</title><h1>GTAPorts catalog feed</h1><a href="./catalog.json">Release metadata (JSON)</a></html>')
+ fs.writeFileSync('public/catalog.json',JSON.stringify(projectLegacy(feed)))
+ fs.writeFileSync('public/catalog-v2.json',JSON.stringify(feed))
+ fs.writeFileSync('public/index.html','<!doctype html><html lang="en"><meta charset="utf-8"><title>GTAPorts</title><h1>GTAPorts catalog feed</h1><a href="./catalog-v2.json">Release metadata (JSON)</a></html>')
  console.log(feed.checked,feed.entries.length,'entries',feed.failures,'failed')
  for(const e of feed.entries.filter(e=>e.health==='retry'))console.log('Retry source',e.id)
 }
