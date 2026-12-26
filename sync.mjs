@@ -14,6 +14,8 @@ const pattern=/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/
 const hosts=new Set(['github.com','deckpointer.com','gillian-guide.github.io','docs.fivem.net','docs.sollumz.org','docs.sannybuilder.com'])
 export function validate(s){
  if(s.id!==undefined&&(!Number.isSafeInteger(s.id)||s.id<0))throw Error('invalid id')
+ if(s.policy&&!['research','variants'].includes(s.policy))throw Error('invalid policy')
+ if(s.policy==='variants'&&Object.keys(s.variants||{}).length===0)throw Error('no variants')
  const u=new URL(s.url)
  if(u.protocol!=='https:'||u.username||u.password||u.port||!hosts.has(u.hostname)||s.kind!=='Guide'&&!pattern.test(s.url))throw Error('source')
 }
